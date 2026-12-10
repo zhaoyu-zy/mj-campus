@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#f4f7fb">
-<title>你在 MJ 校园里是谁</title>
+<title>zhapi · MJ宇宙测试｜你在 MJ 校园里是谁</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
 html,body{height:100%}
@@ -21,6 +21,7 @@ body{
 
 /* ---------- 开始页 ---------- */
 .hero{padding:46px 0 10px;text-align:center}
+.hero .brand{font-size:15px;letter-spacing:.42em;color:#1b3fa0;font-weight:800;margin-bottom:10px;text-transform:lowercase}
 .hero .badge{display:inline-block;font-size:12px;letter-spacing:.16em;color:#1b3fa0;background:#e6eeff;border:1px solid #cfdcff;border-radius:999px;padding:5px 12px;margin-bottom:18px}
 .hero h1{font-size:32px;line-height:1.28;font-weight:900;letter-spacing:-.5px}
 .hero h1 em{font-style:normal;color:#1b3fa0;position:relative}
@@ -92,7 +93,8 @@ body{
 
   <section id="start" class="screen show">
     <div class="hero">
-      <div class="badge">MJ 校 园 · 入 学 测 试</div>
+      <div class="brand">zhapi</div>
+      <div class="badge">MJ 宇 宙 · 入 学 测 试</div>
       <h1>你在 MJ 校园里<br>是<em>谁</em></h1>
       <p>灭霸、钢铁蛋、美国班长、火箭浣熊、奇异大专……<br>同一个班，二十道题，看你坐哪个位置。</p>
     </div>
@@ -123,7 +125,7 @@ body{
       <button class="btn" id="cardBtn">生成我的结果卡</button>
       <button class="btn ghost" id="againBtn">再测一次</button>
     </div>
-    <p class="foot">本测试纯属玩梗，与漫威官方无关<br>角色仅作文本化演绎，不涉及任何官方素材</p>
+    <p class="foot"><b style="letter-spacing:.3em;color:#1b3fa0">zhapi</b> · MJ宇宙测试<br>本测试纯属玩梗，与漫威官方无关；角色仅作文本化演绎，不涉及任何官方素材</p>
   </section>
 
 </div>
@@ -437,7 +439,7 @@ function drawCard(key){
 
   x.textAlign='center';
   x.fillStyle='#1b3fa0'; x.font='700 32px '+FONT;
-  x.fillText('M J 校 园 · 入 学 测 试', W/2, 94);
+  x.fillText('zhapi  ·  M J 宇 宙 测 试', W/2, 94);
   x.fillStyle='#95a2ba'; x.font='600 28px '+FONT;
   x.fillText('你在 MJ 校园里是谁', W/2, 142);
 
@@ -487,7 +489,7 @@ function drawCard(key){
 
     x.textAlign='center';
     x.fillStyle='#a8b3c7'; x.font='600 24px '+FONT;
-    x.fillText('截个图发出去，看看你同桌是哪个', W/2, H-52);
+    x.fillText('zhapi  ·  MJ宇宙测试     截个图发出去', W/2, H-52);
 
     $('cardImg').src = cv.toDataURL('image/jpeg',.92);
     $('modal').classList.add('show');
